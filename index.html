@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel de Conquistas: Auto Seg</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="min-h-screen bg-slate-50 p-4 md:p-6 font-sans">
+    <div class="max-w-7xl mx-auto space-y-6">
+        
+        <!-- Header -->
+        <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-100 flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
+            <div>
+                <h1 class="text-2xl font-bold text-slate-800">Painel de Conquistas: Auto Seg</h1>
+                <p class="text-slate-500 mt-1">Proprietários: Carlos Fabricio Morgado & Thiago Plaza | Bebedouro/SP</p>
+            </div>
+            <div class="bg-green-50 text-green-700 px-4 py-2 rounded-lg flex items-center gap-2 font-medium">
+                <i data-lucide="trophy" class="w-5 h-5"></i>
+                Destaque: Evolução Digital
+            </div>
+        </div>
+
+        <!-- KPIs Row -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+            <!-- KPI 1 -->
+            <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-100 flex items-center gap-4 hover:shadow-md transition-shadow">
+                <div class="p-3 bg-slate-50 rounded-xl">
+                    <i data-lucide="star" class="text-yellow-500 w-6 h-6"></i>
+                </div>
+                <div>
+                    <p class="text-sm text-slate-500 font-medium">Nota Operacional</p>
+                    <h3 class="text-2xl font-bold text-slate-800">10/10</h3>
+                    <p class="text-xs text-slate-400 mt-1">Pós-venda e Preparação</p>
+                </div>
+            </div>
+
+            <!-- KPI 2 -->
+            <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-100 flex items-center gap-4 hover:shadow-md transition-shadow">
+                <div class="p-3 bg-slate-50 rounded-xl">
+                    <i data-lucide="trending-up" class="text-blue-500 w-6 h-6"></i>
+                </div>
+                <div>
+                    <p class="text-sm text-slate-500 font-medium">Ticket Médio</p>
+                    <h3 class="text-2xl font-bold text-slate-800">R$ 45 Mil</h3>
+                    <p class="text-xs text-slate-400 mt-1">Estoque qualificado</p>
+                </div>
+            </div>
+
+            <!-- KPI 3 -->
+            <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-100 flex items-center gap-4 hover:shadow-md transition-shadow">
+                <div class="p-3 bg-slate-50 rounded-xl">
+                    <i data-lucide="award" class="text-purple-500 w-6 h-6"></i>
+                </div>
+                <div>
+                    <p class="text-sm text-slate-500 font-medium">Tradição</p>
+                    <h3 class="text-2xl font-bold text-slate-800">10+ Anos</h3>
+                    <p class="text-xs text-slate-400 mt-1">De mercado em Bebedouro</p>
+                </div>
+            </div>
+
+            <!-- KPI 4 -->
+            <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-100 flex items-center gap-4 hover:shadow-md transition-shadow">
+                <div class="p-3 bg-slate-50 rounded-xl">
+                    <i data-lucide="car-front" class="text-green-500 w-6 h-6"></i>
+                </div>
+                <div>
+                    <p class="text-sm text-slate-500 font-medium">Base de Vendas</p>
+                    <h3 class="text-2xl font-bold text-slate-800">~5/mês</h3>
+                    <p class="text-xs text-slate-400 mt-1">Vendas consistentes</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Content Grid -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+            
+            <!-- Timeline of Wins -->
+            <div class="lg:col-span-2 bg-white rounded-2xl p-6 shadow-sm border border-slate-100">
+                <div class="flex items-center gap-2 mb-6">
+                    <i data-lucide="trending-up" class="text-blue-600 w-6 h-6"></i>
+                    <h2 class="text-xl font-bold text-slate-800">Linha do Tempo de Avanços</h2>
+                </div>
+                
+                <div class="space-y-6 relative before:absolute before:inset-0 before:ml-5 before:-translate-x-px md:before:mx-auto md:before:translate-x-0 before:h-full before:w-0.5 before:bg-gradient-to-b before:from-transparent before:via-slate-300 before:to-transparent">
+                    
+                    <!-- Milestone 1 -->
+                    <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
+                        <div class="flex items-center justify-center w-10 h-10 rounded-full border border-white bg-slate-100 shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10">
+                            <i data-lucide="video" class="text-blue-500 w-5 h-5"></i>
+                        </div>
+                        <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] p-4 rounded-xl border border-slate-100 bg-white shadow-sm">
+                            <div class="flex items-center justify-between mb-1">
+                                <h3 class="font-bold text-slate-800 text-sm">Quebra de Barreira: Vídeo Aparecendo!</h3>
+                            </div>
+                            <p class="text-xs text-blue-600 font-medium mb-2">26 de Maio, 2026</p>
+                            <p class="text-slate-600 text-sm leading-relaxed">
+                                Carlos superou a resistência inicial e gravou conteúdo aparecendo em vídeo, humanizando a marca.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Milestone 2 -->
+                    <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
+                        <div class="flex items-center justify-center w-10 h-10 rounded-full border border-white bg-slate-100 shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10">
+                            <i data-lucide="trending-up" class="text-green-500 w-5 h-5"></i>
+                        </div>
+                        <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] p-4 rounded-xl border border-slate-100 bg-white shadow-sm">
+                            <div class="flex items-center justify-between mb-1">
+                                <h3 class="font-bold text-slate-800 text-sm">Aumento de Frequência no Instagram</h3>
+                            </div>
+                            <p class="text-xs text-blue-600 font-medium mb-2">26 de Maio, 2026</p>
+                            <p class="text-slate-600 text-sm leading-relaxed">
+                                Após a reunião de análise, a loja aumentou consistentemente o volume de postagens na rede social.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Milestone 3 -->
+                    <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
+                        <div class="flex items-center justify-center w-10 h-10 rounded-full border border-white bg-slate-100 shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10">
+                            <i data-lucide="calendar-check" class="text-orange-500 w-5 h-5"></i>
+                        </div>
+                        <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] p-4 rounded-xl border border-slate-100 bg-white shadow-sm">
+                            <div class="flex items-center justify-between mb-1">
+                                <h3 class="font-bold text-slate-800 text-sm">Feirão Estruturado</h3>
+                            </div>
+                            <p class="text-xs text-blue-600 font-medium mb-2">25 de Maio, 2026</p>
+                            <p class="text-slate-600 text-sm leading-relaxed">
+                                Agendamento e estruturação de Feirão em parceria com o banco Santander (dias 28, 29 e 30).
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Milestone 4 -->
+                    <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
+                        <div class="flex items-center justify-center w-10 h-10 rounded-full border border-white bg-slate-100 shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10">
+                            <i data-lucide="instagram" class="text-pink-500 w-5 h-5"></i>
+                        </div>
+                        <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] p-4 rounded-xl border border-slate-100 bg-white shadow-sm">
+                            <div class="flex items-center justify-between mb-1">
+                                <h3 class="font-bold text-slate-800 text-sm">Otimização de Perfil (Bio)</h3>
+                            </div>
+                            <p class="text-xs text-blue-600 font-medium mb-2">19 de Maio, 2026</p>
+                            <p class="text-slate-600 text-sm leading-relaxed">
+                                Alteração da Bio do Instagram incluindo CTA, link do WhatsApp e autoridade de "10 anos de loja".
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Milestone 5 -->
+                    <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
+                        <div class="flex items-center justify-center w-10 h-10 rounded-full border border-white bg-slate-100 shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10">
+                            <i data-lucide="trophy" class="text-yellow-500 w-5 h-5"></i>
+                        </div>
+                        <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] p-4 rounded-xl border border-slate-100 bg-white shadow-sm">
+                            <div class="flex items-center justify-between mb-1">
+                                <h3 class="font-bold text-slate-800 text-sm">Campanha "Mãe na Direção"</h3>
+                            </div>
+                            <p class="text-xs text-blue-600 font-medium mb-2">30 de Abril, 2026</p>
+                            <p class="text-slate-600 text-sm leading-relaxed">
+                                Planejamento da primeira grande campanha promocional estruturada (Estoura Balão + Indique e Ganhe).
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Operational Strengths -->
+            <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-100">
+                <div class="flex items-center gap-2 mb-6">
+                    <i data-lucide="check-circle-2" class="text-green-600 w-6 h-6"></i>
+                    <h2 class="text-xl font-bold text-slate-800">Forças da Operação</h2>
+                </div>
+                <p class="text-sm text-slate-500 mb-6 pb-4 border-b border-slate-100">
+                    Pontos de excelência identificados durante a análise de autoavaliação (PPL) da loja. A fundação do negócio é extremamente sólida.
+                </p>
+                
+                <div class="space-y-4">
+                    <!-- Strength 1 -->
+                    <div class="flex gap-3 p-3 rounded-lg hover:bg-slate-50 transition-colors">
+                        <div class="mt-0.5">
+                            <i data-lucide="check-circle-2" class="text-green-500 w-[18px] h-[18px]"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-sm font-bold text-slate-800">Excelência em Preparação (Nota 10)</h4>
+                            <p class="text-xs text-slate-500 mt-1">Manutenção, documentação e estética dos veículos impecáveis.</p>
+                        </div>
+                    </div>
+
+                    <!-- Strength 2 -->
+                    <div class="flex gap-3 p-3 rounded-lg hover:bg-slate-50 transition-colors">
+                        <div class="mt-0.5">
+                            <i data-lucide="check-circle-2" class="text-green-500 w-[18px] h-[18px]"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-sm font-bold text-slate-800">Pós-Venda Forte (Nota 10)</h4>
+                            <p class="text-xs text-slate-500 mt-1">Foco total na satisfação do cliente, garantindo fidelização e confiança.</p>
+                        </div>
+                    </div>
+
+                    <!-- Strength 3 -->
+                    <div class="flex gap-3 p-3 rounded-lg hover:bg-slate-50 transition-colors">
+                        <div class="mt-0.5">
+                            <i data-lucide="check-circle-2" class="text-green-500 w-[18px] h-[18px]"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-sm font-bold text-slate-800">Cumprimento de Prazos (Nota 10)</h4>
+                            <p class="text-xs text-slate-500 mt-1">Orçamentos e entregas de veículos sempre realizados dentro do prazo acordado.</p>
+                        </div>
+                    </div>
+
+                    <!-- Strength 4 -->
+                    <div class="flex gap-3 p-3 rounded-lg hover:bg-slate-50 transition-colors">
+                        <div class="mt-0.5">
+                            <i data-lucide="check-circle-2" class="text-green-500 w-[18px] h-[18px]"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-sm font-bold text-slate-800">Estoque Saudável</h4>
+                            <p class="text-xs text-slate-500 mt-1">Mantém uma média de 18 a 20 carros em estoque, demonstrando capacidade de giro.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Motivation Card -->
+                <div class="mt-8 bg-gradient-to-br from-blue-50 to-indigo-50 rounded-xl p-5 border border-blue-100">
+                    <h4 class="font-bold text-blue-900 mb-2">O Maior Desafio Superado</h4>
+                    <p class="text-sm text-blue-800 leading-relaxed">
+                        Apesar de 8 anos de mercado trabalhando de forma tradicional, a loja conseguiu <strong>quebrar o paradigma do digital</strong>, organizando o Instagram, alterando a identidade visual e perdendo o medo de aparecer nos vídeos. A base operacional perfeita é o motor para escalar essas novas ações de marketing.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Initialize Lucide Icons -->
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
